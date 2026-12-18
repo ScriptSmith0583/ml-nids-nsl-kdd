@@ -1,0 +1,17 @@
+# Virtual environments & caches
+ids_env/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw datasets & temporary files
+data/
+*.log
+*.deb
+streamlit.log
+
+# Secrets & OS files
+.env
+.DS_Store
+Thumbs.db
